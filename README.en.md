@@ -44,9 +44,11 @@ Start a new session. Use `$frontend-design-system` in [Codex](https://developers
 
 Expect the active Fluent theme and the installed path. `npx --yes skills@1.12.2 list -g` shows installation records. Omit `-g` for project scope. Check the actual host's skill list as well.
 
-Automatic selection depends on the host. To require visual review, add this to your project's `AGENTS.md`, `CLAUDE.md` or [Antigravity rules](https://antigravity.google/docs/rules/).
+Automatic selection depends on the host. A change to one label counts, including a string in a translation file. Internal notes, code comments and developer logs are out of scope. Test automatic selection in a fresh session using a copy of the demo. Ask only “Change the 查看详情 button to 查看浮标详情.” Check the order of events. The agent should read the skill and design rules before editing, then open screenshots and exercise the dialog on all three screen sizes.
 
-> For every frontend UI change, invoke frontend-design-system first. Read its DESIGN.md and the project design rules. Render the changed page, exercise the key interactions and open desktop, tablet and mobile screenshots. Fix related defects at their source. Repeat the failing case and all three screen checks. Include screenshots and test results. Mark missing checks and unresolved problems as incomplete. Leave code untouched for review-only requests.
+To require visual review, add this to your project's `AGENTS.md`, `CLAUDE.md` or [Antigravity rules](https://antigravity.google/docs/rules/).
+
+> For every frontend UI change, including a single label edit, invoke frontend-design-system first. Read its DESIGN.md and the project design rules. Render the changed page, exercise the key interactions and open desktop, tablet and mobile screenshots. Fix related defects at their source. Repeat the failing case and all three screen checks. Include screenshots and test results. Mark missing checks and unresolved problems as incomplete. Leave code untouched for review-only requests.
 
 ## Run the demo
 
