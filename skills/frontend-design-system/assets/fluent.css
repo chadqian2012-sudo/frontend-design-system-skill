@@ -1,0 +1,62 @@
+/* fluent | Web starting values. Use one theme per surface. */
+:root {
+  --ui-font: "Segoe UI", "Microsoft YaHei", system-ui, sans-serif;
+  --ui-body: 400 0.875rem/1.42857 var(--ui-font);
+  --ui-title: 600 1.5rem/1.3334 var(--ui-font);
+  --ui-label: 400 0.75rem/1.3334 var(--ui-font);
+
+  --ui-bg: #fafafa;
+  --ui-surface: #ffffff;
+  --ui-text: #242424;
+  --ui-muted: #616161;
+  --ui-line: #d1d1d1;
+  --ui-stroke: #707070;
+  --ui-primary: #0f6cbd;
+  --ui-on-primary: #ffffff;
+  --ui-hover: #115ea3;
+  --ui-selected: #ebf3fc;
+  --ui-focus: #242424;
+  --ui-danger: #b10e1c;
+  --ui-success: #0e700e;
+
+  --ui-s1: 4px;
+  --ui-s2: 8px;
+  --ui-s3: 12px;
+  --ui-s4: 16px;
+  --ui-s5: 24px;
+  --ui-s6: 32px;
+  --ui-max: 1920px;
+  --ui-control: 32px;
+  --ui-row: 40px;
+  --ui-icon: 20px;
+  --ui-touch: 44px;
+  --ui-radius: 4px;
+  --ui-panel-radius: 8px;
+  --ui-shadow: 0 0 2px rgb(0 0 0 / 12%), 0 4px 8px rgb(0 0 0 / 14%);
+
+  --ui-bp-md: 480px;
+  --ui-bp-lg: 640px;
+  --ui-bp-xl: 1024px;
+  --ui-bp-2xl: 1366px;
+  --ui-bp-3xl: 1920px;
+  --ui-cols: 4; --ui-gap: 12px; --ui-edge: 16px; --ui-range: base;
+}
+
+@media (min-width: 480px) {
+  :root { --ui-cols: 4; --ui-gap: 16px; --ui-edge: 20px; --ui-range: md; }
+}
+@media (min-width: 640px) {
+  :root { --ui-cols: 8; --ui-gap: 16px; --ui-edge: 24px; --ui-range: lg; }
+}
+@media (min-width: 1024px) {
+  :root { --ui-cols: 12; --ui-gap: 20px; --ui-edge: 32px; --ui-range: xl; }
+}
+@media (min-width: 1366px) {
+  :root { --ui-cols: 12; --ui-gap: 24px; --ui-edge: 40px; --ui-range: 2xl; }
+}
+@media (min-width: 1920px) {
+  :root { --ui-cols: 12; --ui-gap: 32px; --ui-edge: 48px; --ui-range: 3xl; }
+}
+@media (pointer: coarse) {
+  :root { --ui-control: var(--ui-touch); --ui-row: max(40px, var(--ui-touch)); }
+}

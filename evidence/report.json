@@ -1,0 +1,214 @@
+{
+  "browser": "159.0.8154.113",
+  "axe": "4.14.1",
+  "page": "index.html",
+  "interactions": "requested",
+  "visualReview": "required",
+  "views": [
+    {
+      "name": "desktop",
+      "width": 1440,
+      "height": 900,
+      "touch": false,
+      "states": [
+        {
+          "state": "initial",
+          "shot": "desktop-initial.png",
+          "viewport": {
+            "width": 1440,
+            "height": 900
+          },
+          "errors": [],
+          "review": []
+        },
+        {
+          "state": "details",
+          "shot": "desktop-details.png",
+          "viewport": {
+            "width": 1440,
+            "height": 900
+          },
+          "errors": [],
+          "review": []
+        }
+      ],
+      "errors": [],
+      "flow": "completed",
+      "sweep": [
+        {
+          "width": 320,
+          "errors": [],
+          "review": []
+        },
+        {
+          "width": 1311,
+          "errors": [],
+          "review": []
+        },
+        {
+          "width": 1312,
+          "errors": [],
+          "review": []
+        },
+        {
+          "width": 1313,
+          "errors": [],
+          "review": []
+        },
+        {
+          "width": 671,
+          "errors": [],
+          "review": []
+        },
+        {
+          "width": 672,
+          "errors": [],
+          "review": []
+        },
+        {
+          "width": 673,
+          "errors": [],
+          "review": []
+        },
+        {
+          "width": 1055,
+          "errors": [],
+          "review": []
+        },
+        {
+          "width": 1056,
+          "errors": [],
+          "review": []
+        },
+        {
+          "width": 1057,
+          "errors": [],
+          "review": []
+        },
+        {
+          "width": 1583,
+          "errors": [],
+          "review": []
+        },
+        {
+          "width": 1584,
+          "errors": [],
+          "review": []
+        },
+        {
+          "width": 1585,
+          "errors": [],
+          "review": []
+        }
+      ]
+    },
+    {
+      "name": "laptop",
+      "width": 1280,
+      "height": 720,
+      "touch": false,
+      "states": [
+        {
+          "state": "initial",
+          "shot": "laptop-initial.png",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "errors": [],
+          "review": []
+        },
+        {
+          "state": "details",
+          "shot": "laptop-details.png",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "errors": [],
+          "review": []
+        }
+      ],
+      "errors": [],
+      "flow": "completed"
+    },
+    {
+      "name": "tablet",
+      "width": 768,
+      "height": 1024,
+      "touch": true,
+      "states": [
+        {
+          "state": "initial",
+          "shot": "tablet-initial.png",
+          "viewport": {
+            "width": 768,
+            "height": 1024
+          },
+          "errors": [],
+          "review": []
+        },
+        {
+          "state": "details",
+          "shot": "tablet-details.png",
+          "viewport": {
+            "width": 768,
+            "height": 1024
+          },
+          "errors": [],
+          "review": []
+        }
+      ],
+      "errors": [],
+      "flow": "completed"
+    },
+    {
+      "name": "mobile",
+      "width": 390,
+      "height": 844,
+      "touch": true,
+      "states": [
+        {
+          "state": "initial",
+          "shot": "mobile-initial.png",
+          "viewport": {
+            "width": 390,
+            "height": 844
+          },
+          "errors": [],
+          "review": []
+        },
+        {
+          "state": "details",
+          "shot": "mobile-details.png",
+          "viewport": {
+            "width": 390,
+            "height": 844
+          },
+          "errors": [],
+          "review": []
+        },
+        {
+          "state": "large-text",
+          "shot": "mobile-large-text.png",
+          "viewport": {
+            "width": 320,
+            "height": 844
+          },
+          "errors": [],
+          "review": [
+            {
+              "id": "color-contrast",
+              "targets": [
+                "#active",
+                "#active > .id"
+              ]
+            }
+          ]
+        }
+      ],
+      "errors": [],
+      "flow": "completed"
+    }
+  ]
+}

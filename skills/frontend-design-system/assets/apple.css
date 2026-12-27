@@ -1,0 +1,50 @@
+/* apple | Web starting values. Use one theme per surface. */
+:root {
+  --ui-font: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  --ui-body: 400 1.0625rem/1.48 var(--ui-font);
+  --ui-title: 700 2.125rem/1.21 var(--ui-font);
+  --ui-label: 500 0.8125rem/1.4 var(--ui-font);
+
+  --ui-bg: #f5f5f7;
+  --ui-surface: #ffffff;
+  --ui-text: #1d1d1f;
+  --ui-muted: #56565c;
+  --ui-line: #d8d8dc;
+  --ui-stroke: #787880;
+  --ui-primary: #0064c8;
+  --ui-on-primary: #ffffff;
+  --ui-hover: #0054a8;
+  --ui-selected: #e3eeff;
+  --ui-focus: #0054a8;
+  --ui-danger: #b42318;
+  --ui-success: #217046;
+
+  --ui-s1: 4px;
+  --ui-s2: 8px;
+  --ui-s3: 12px;
+  --ui-s4: 16px;
+  --ui-s5: 24px;
+  --ui-s6: 32px;
+  --ui-max: 1120px;
+  --ui-control: 44px;
+  --ui-row: 52px;
+  --ui-icon: 20px;
+  --ui-touch: 44px;
+  --ui-radius: 10px;
+  --ui-panel-radius: 18px;
+  --ui-shadow: 0 8px 32px rgb(0 0 0 / 12%);
+
+  --ui-bp-md: 640px;
+  --ui-bp-lg: 1024px;
+  --ui-cols: 4; --ui-gap: 16px; --ui-edge: 20px; --ui-range: base;
+}
+
+@media (min-width: 640px) {
+  :root { --ui-cols: 8; --ui-gap: 24px; --ui-edge: 32px; --ui-range: md; }
+}
+@media (min-width: 1024px) {
+  :root { --ui-cols: 12; --ui-gap: 32px; --ui-edge: 48px; --ui-range: lg; }
+}
+@media (pointer: coarse) {
+  :root { --ui-control: var(--ui-touch); --ui-row: max(52px, var(--ui-touch)); }
+}

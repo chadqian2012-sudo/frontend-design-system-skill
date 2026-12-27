@@ -1,0 +1,58 @@
+/* material | Web starting values. Use one theme per surface. */
+:root {
+  --ui-font: Roboto, "Noto Sans", "Microsoft YaHei", system-ui, sans-serif;
+  --ui-body: 400 1rem/1.5 var(--ui-font);
+  --ui-title: 400 1.5rem/1.3334 var(--ui-font);
+  --ui-label: 500 0.875rem/1.43 var(--ui-font);
+
+  --ui-bg: #fffbfe;
+  --ui-surface: #f3edf7;
+  --ui-text: #1d1b20;
+  --ui-muted: #49454f;
+  --ui-line: #cac4d0;
+  --ui-stroke: #79747e;
+  --ui-primary: #6750a4;
+  --ui-on-primary: #ffffff;
+  --ui-hover: #584190;
+  --ui-selected: #eaddff;
+  --ui-focus: #4f378b;
+  --ui-danger: #b3261e;
+  --ui-success: #236b45;
+
+  --ui-s1: 4px;
+  --ui-s2: 8px;
+  --ui-s3: 12px;
+  --ui-s4: 16px;
+  --ui-s5: 24px;
+  --ui-s6: 32px;
+  --ui-max: 1600px;
+  --ui-control: 40px;
+  --ui-row: 56px;
+  --ui-icon: 24px;
+  --ui-touch: 48px;
+  --ui-radius: 999px;
+  --ui-panel-radius: 16px;
+  --ui-shadow: 0 1px 3px 1px rgb(0 0 0 / 15%), 0 1px 2px rgb(0 0 0 / 30%);
+
+  --ui-bp-md: 600px;
+  --ui-bp-lg: 840px;
+  --ui-bp-xl: 1200px;
+  --ui-bp-2xl: 1600px;
+  --ui-cols: 4; --ui-gap: 16px; --ui-edge: 16px; --ui-range: base;
+}
+
+@media (min-width: 600px) {
+  :root { --ui-cols: 8; --ui-gap: 24px; --ui-edge: 24px; --ui-range: md; }
+}
+@media (min-width: 840px) {
+  :root { --ui-cols: 12; --ui-gap: 24px; --ui-edge: 32px; --ui-range: lg; }
+}
+@media (min-width: 1200px) {
+  :root { --ui-cols: 12; --ui-gap: 24px; --ui-edge: 48px; --ui-range: xl; }
+}
+@media (min-width: 1600px) {
+  :root { --ui-cols: 12; --ui-gap: 32px; --ui-edge: 64px; --ui-range: 2xl; }
+}
+@media (pointer: coarse) {
+  :root { --ui-control: var(--ui-touch); --ui-row: max(56px, var(--ui-touch)); }
+}
