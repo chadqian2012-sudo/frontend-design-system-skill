@@ -1,0 +1,58 @@
+/* carbon | Web starting values. Use one theme per surface. */
+:root {
+  --ui-font: "IBM Plex Sans", "Segoe UI", "Microsoft YaHei", system-ui, sans-serif;
+  --ui-body: 400 0.875rem/1.42857 var(--ui-font);
+  --ui-title: 400 2rem/1.25 var(--ui-font);
+  --ui-label: 400 0.75rem/1.3334 var(--ui-font);
+
+  --ui-bg: #f4f4f4;
+  --ui-surface: #ffffff;
+  --ui-text: #161616;
+  --ui-muted: #525252;
+  --ui-line: #e0e0e0;
+  --ui-stroke: #737373;
+  --ui-primary: #0f62fe;
+  --ui-on-primary: #ffffff;
+  --ui-hover: #0050e6;
+  --ui-selected: #d0e2ff;
+  --ui-focus: #0f62fe;
+  --ui-danger: #da1e28;
+  --ui-success: #198038;
+
+  --ui-s1: 4px;
+  --ui-s2: 8px;
+  --ui-s3: 12px;
+  --ui-s4: 16px;
+  --ui-s5: 24px;
+  --ui-s6: 32px;
+  --ui-max: 1584px;
+  --ui-control: 40px;
+  --ui-row: 48px;
+  --ui-icon: 16px;
+  --ui-touch: 48px;
+  --ui-radius: 0px;
+  --ui-panel-radius: 0px;
+  --ui-shadow: 0 2px 6px rgb(0 0 0 / 30%);
+
+  --ui-bp-md: 672px;
+  --ui-bp-lg: 1056px;
+  --ui-bp-xl: 1312px;
+  --ui-bp-2xl: 1584px;
+  --ui-cols: 4; --ui-gap: 32px; --ui-edge: 16px; --ui-range: base;
+}
+
+@media (min-width: 672px) {
+  :root { --ui-cols: 8; --ui-gap: 32px; --ui-edge: 32px; --ui-range: md; }
+}
+@media (min-width: 1056px) {
+  :root { --ui-cols: 16; --ui-gap: 32px; --ui-edge: 32px; --ui-range: lg; }
+}
+@media (min-width: 1312px) {
+  :root { --ui-cols: 16; --ui-gap: 32px; --ui-edge: 32px; --ui-range: xl; }
+}
+@media (min-width: 1584px) {
+  :root { --ui-cols: 16; --ui-gap: 32px; --ui-edge: 40px; --ui-range: 2xl; }
+}
+@media (pointer: coarse) {
+  :root { --ui-control: var(--ui-touch); --ui-row: max(48px, var(--ui-touch)); }
+}

@@ -1,0 +1,6 @@
+interface:
+  display_name: "前端设计与三端验收"
+  short_description: "按项目选择一套设计体系，实测桌面、平板与手机页面并修复问题"
+  default_prompt: "请用 $frontend-design-system 按项目现有风格完成页面，检查三种屏幕并附上修复后的截图。"
+policy:
+  allow_implicit_invocation: true
